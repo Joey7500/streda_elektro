@@ -4939,12 +4939,6 @@
 		(color 0 0 0 0)
 		(uuid "e7d33870-abc7-4079-93b5-9e1f7d3ec100")
 	)
-	(junction
-		(at 229.87 278.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ee6f8407-60c8-499c-9288-8d65173da4c0")
-	)
 	(wire
 		(pts
 			(xy 181.61 266.7) (xy 166.37 266.7)
@@ -4997,7 +4991,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 275.59) (xy 233.68 275.59)
+			(xy 229.87 283.21) (xy 234.95 283.21)
 		)
 		(stroke
 			(width 0)
@@ -5647,7 +5641,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 284.48) (xy 229.87 278.13)
+			(xy 229.87 284.48) (xy 229.87 283.21)
 		)
 		(stroke
 			(width 0)
@@ -6157,16 +6151,6 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 278.13) (xy 229.87 275.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da252a2f-b324-4d18-82b3-6c109b1a0131")
-	)
-	(wire
-		(pts
 			(xy 335.28 231.14) (xy 335.28 229.87)
 		)
 		(stroke
@@ -6439,7 +6423,7 @@
 	)
 	(global_label "DRV_ENA"
 		(shape input)
-		(at 233.68 275.59 0)
+		(at 234.95 283.21 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6449,7 +6433,7 @@
 		)
 		(uuid "30cb0e9b-f67b-4b56-89da-0f512c5fe238")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 244.8295 275.59 0)
+			(at 246.0995 283.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
